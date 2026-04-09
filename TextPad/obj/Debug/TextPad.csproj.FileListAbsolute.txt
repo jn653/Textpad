@@ -1,0 +1,10 @@
+C:\Users\juann\source\repos\TextPad Project\TextPad\TextPad\bin\Debug\TextPad.exe.config
+C:\Users\juann\source\repos\TextPad Project\TextPad\TextPad\bin\Debug\TextPad.exe
+C:\Users\juann\source\repos\TextPad Project\TextPad\TextPad\bin\Debug\TextPad.pdb
+C:\Users\juann\source\repos\TextPad Project\TextPad\TextPad\obj\Debug\TextPad.csproj.AssemblyReference.cache
+C:\Users\juann\source\repos\TextPad Project\TextPad\TextPad\obj\Debug\TextPad.NotePad.resources
+C:\Users\juann\source\repos\TextPad Project\TextPad\TextPad\obj\Debug\TextPad.Properties.Resources.resources
+C:\Users\juann\source\repos\TextPad Project\TextPad\TextPad\obj\Debug\TextPad.csproj.GenerateResource.cache
+C:\Users\juann\source\repos\TextPad Project\TextPad\TextPad\obj\Debug\TextPad.csproj.CoreCompileInputs.cache
+C:\Users\juann\source\repos\TextPad Project\TextPad\TextPad\obj\Debug\TextPad.exe
+C:\Users\juann\source\repos\TextPad Project\TextPad\TextPad\obj\Debug\TextPad.pdb
